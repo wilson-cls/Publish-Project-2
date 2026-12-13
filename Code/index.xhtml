@@ -28,11 +28,11 @@
           <!-- Brand Logo -->
           <div class="brand">
             <div class="brand-icon"></div>
-            <span class="brand-name">Nama Aplikasi</span>
+            <span class="brand-name">Publish</span>
           </div>
 
           <!-- Primary Action Button -->
-          <button type="button" class="btn-create">
+          <button type="button" class="btn-create" data-target="page-create">
             <i class="fa-solid fa-plus"></i> Create New Project
           </button>
 
@@ -41,31 +41,31 @@
             <p class="menu-title">MAIN MENU</p>
             <ul class="menu-list">
               <li>
-                <a href="#" class="menu-item active">
+                <a href="#" class="menu-item active" data-target="page-dashboard">
                   <i class="fa-solid fa-border-all"></i>
                   <span>Dashboard</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-projects">
                   <i class="fa-regular fa-folder"></i>
                   <span>Projects</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-calendar">
                   <i class="fa-regular fa-calendar"></i>
                   <span>Calendar</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-members">
                   <i class="fa-solid fa-user-group"></i>
                   <span>Members</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-templates">
                   <i class="fa-regular fa-file-lines"></i>
                   <span>Templates</span>
                 </a>
@@ -78,19 +78,19 @@
             <p class="menu-title">RECENT PROJECTS</p>
             <ul class="project-list">
               <li>
-                <a href="#" class="project-item">
+                <a href="#" class="project-item" data-target="page-proj-hmif">
                   <span class="dot purple"></span>
                   <span>HMIF Tech Week 2025</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="project-item">
+                <a href="#" class="project-item" data-target="page-proj-presensi">
                   <span class="dot blue"></span>
                   <span>Mobile App Presensi</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="project-item">
+                <a href="#" class="project-item" data-target="page-proj-rekrutmen">
                   <span class="dot green"></span>
                   <span>Rekrutmen Anggota Baru</span>
                 </a>
@@ -103,19 +103,19 @@
             <p class="menu-title">HELP &amp; INFO</p>
             <ul class="menu-list">
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-about">
                   <i class="fa-solid fa-circle-info"></i>
                   <span>About Us</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-contact">
                   <i class="fa-regular fa-envelope"></i>
                   <span>Contact Us</span>
                 </a>
               </li>
               <li>
-                <a href="#" class="menu-item">
+                <a href="#" class="menu-item" data-target="page-faq">
                   <i class="fa-regular fa-circle-question"></i>
                   <span>FAQ</span>
                 </a>
@@ -129,11 +129,393 @@
           <div class="user-profile">
             <div class="avatar avatar-sm">A</div>
             <div class="user-info">
-              <span class="user-name"></span>
+              <span class="user-name">Andi Pratama</span>
+              <span class="user-role">Project Lead</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAIN WRAPPER -->
+      <div class="main-wrapper">
+        <!-- TOPBAR -->
+        <div class="topbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search tasks, projects, or members..." />
+          </div>
+          <div class="topbar-actions">
+            <button type="button" class="btn-notification" title="Notifications">
+              <i class="fa-regular fa-bell"></i>
+              <span class="notif-dot"></span>
+            </button>
+            <div class="avatar avatar-sm bg-purple">A</div>
+          </div>
+        </div>
+
+        <!-- CONTENT AREA (SEMUA SIMULASI TAB) -->
+        <div class="content">
+          <!-- 1. TAB: DASHBOARD -->
+          <div id="page-dashboard" class="tab-content active">
+            <div class="greeting">
+              <p class="date-text">Minggu, 13 Desember 2026</p>
+              <h1>Selamat Datang Kembali, Andi!</h1>
+              <p class="subtitle">Berikut ringkasan tugas dan progres proyek tim kamu hari ini.</p>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-number green">12</span>
+                <div class="stat-label">Tasks Completed</div>
+                <div class="stat-sub">+3 dari minggu lalu</div>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number purple">5</span>
+                <div class="stat-label">Active Projects</div>
+                <div class="stat-sub">2 mendekati deadline</div>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number yellow">4</span>
+                <div class="stat-label">Pending Reviews</div>
+                <div class="stat-sub">Menunggu persetujuanmu</div>
+              </div>
+            </div>
+
+            <div class="tasks-section">
+              <div class="section-header">
+                <h2>My Tasks Today</h2>
+                <a href="#" class="view-all" data-target="page-projects">Lihat Semua</a>
+              </div>
+              <div class="task-list">
+                <div class="task-card">
+                  <div class="task-left">
+                    <div class="checkbox"></div>
+                    <div>
+                      <div class="task-title">Finalisasi Desain Poster Publikasi</div>
+                      <div class="task-meta">HMIF Tech Week 2025 &bull; Hari ini, 17:00</div>
+                    </div>
+                  </div>
+                  <span class="priority-dot red" title="High Priority"></span>
+                </div>
+                <div class="task-card">
+                  <div class="task-left">
+                    <div class="checkbox"></div>
+                    <div>
+                      <div class="task-title">Testing API Login Mahasiswa</div>
+                      <div class="task-meta">Mobile App Presensi &bull; Besok</div>
+                    </div>
+                  </div>
+                  <span class="priority-dot yellow" title="Medium Priority"></span>
+                </div>
+                <div class="task-card completed">
+                  <div class="task-left">
+                    <div class="checkbox checked"><i class="fa-solid fa-check"></i></div>
+                    <div>
+                      <div class="task-title">Rapat Koordinasi Panitia Inti</div>
+                      <div class="task-meta">Rekrutmen Anggota Baru &bull; Selesai</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mentions-section">
+              <div class="section-header">
+                <div class="mentions-title">
+                  <span class="at-icon">@</span>
+                  <h2>Recent Mentions</h2>
+                  <span class="badge-count">2</span>
+                </div>
+              </div>
+              <div class="mention-list">
+                <div class="mention-card">
+                  <div class="avatar avatar-md bg-blue">R</div>
+                  <div>
+                    <div class="mention-author">Rina Wulandari</div>
+                    <div class="mention-context">
+                      menyebut kamu di <a href="#" data-target="page-proj-hmif">HMIF Tech Week 2025</a>
+                    </div>
+                    <div class="mention-quote">"@Andi tolong cek draft caption Instagram sebelum di-publish sore ini ya."</div>
+                    <div class="mention-time">25 menit yang lalu</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. TAB: PROJECTS -->
+          <div id="page-projects" class="tab-content">
+            <div class="greeting">
+              <h1>All Projects</h1>
+              <p class="subtitle">Kelola seluruh proyek aktif, arsip, dan status pengerjaan tim.</p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="project-badge purple-badge">Event</div>
+                <h3 class="card-title">HMIF Tech Week 2025</h3>
+                <p class="stat-sub">Progress: 75% &bull; 14 Anggota</p>
+                <div class="progress-bar"><div class="progress-fill purple" style="width: 75%"></div></div>
+              </div>
+              <div class="stat-card">
+                <div class="project-badge blue-badge">Development</div>
+                <h3 class="card-title">Mobile App Presensi</h3>
+                <p class="stat-sub">Progress: 45% &bull; 6 Anggota</p>
+                <div class="progress-bar"><div class="progress-fill blue" style="width: 45%"></div></div>
+              </div>
+              <div class="stat-card">
+                <div class="project-badge green-badge">HR &amp; Internal</div>
+                <h3 class="card-title">Rekrutmen Anggota Baru</h3>
+                <p class="stat-sub">Progress: 90% &bull; 8 Anggota</p>
+                <div class="progress-bar"><div class="progress-fill green" style="width: 90%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. TAB: CALENDAR -->
+          <div id="page-calendar" class="tab-content">
+            <div class="greeting">
+              <h1>Schedule &amp; Calendar</h1>
+              <p class="subtitle">Jadwal publikasi, rapat tim, dan tenggat waktu bulan Desember 2026.</p>
+            </div>
+            <div class="task-list">
+              <div class="task-card">
+                <div class="task-left">
+                  <div class="date-box"><strong>14</strong><span>DES</span></div>
+                  <div>
+                    <div class="task-title">Publish Teaser Video Tech Week</div>
+                    <div class="task-meta">10:00 WIB &bull; Instagram &amp; TikTok</div>
+                  </div>
+                </div>
+                <span class="badge-count">Terjadwal</span>
+              </div>
+              <div class="task-card">
+                <div class="task-left">
+                  <div class="date-box"><strong>18</strong><span>DES</span></div>
+                  <div>
+                    <div class="task-title">Sprint Review Mobile App Presensi</div>
+                    <div class="task-meta">19:30 WIB &bull; Google Meet</div>
+                  </div>
+                </div>
+                <span class="badge-count">Meeting</span>
+              </div>
+              <div class="task-card">
+                <div class="task-left">
+                  <div class="date-box"><strong>22</strong><span>DES</span></div>
+                  <div>
+                    <div class="task-title">Pengumuman Lolos Wawancara</div>
+                    <div class="task-meta">15:00 WIB &bull; Website Resmi</div>
+                  </div>
+                </div>
+                <span class="badge-count">Deadline</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. TAB: MEMBERS -->
+          <div id="page-members" class="tab-content">
+            <div class="greeting">
+              <h1>Team Members</h1>
+              <p class="subtitle">Daftar anggota aktif yang berkolaborasi di workspace Publish.</p>
+            </div>
+            <div class="mention-list">
+              <div class="mention-card">
+                <div class="avatar avatar-md bg-purple">A</div>
+                <div>
+                  <div class="mention-author">Andi Pratama <span class="badge-count">Admin</span></div>
+                  <div class="mention-context">Project Lead &bull; andi@publish.id</div>
+                </div>
+              </div>
+              <div class="mention-card">
+                <div class="avatar avatar-md bg-blue">R</div>
+                <div>
+                  <div class="mention-author">Rina Wulandari</div>
+                  <div class="mention-context">UI/UX &amp; Social Media Specialist &bull; rina@publish.id</div>
+                </div>
+              </div>
+              <div class="mention-card">
+                <div class="avatar avatar-md bg-orange">B</div>
+                <div>
+                  <div class="mention-author">Budi Santoso</div>
+                  <div class="mention-context">Frontend &amp; Mobile Developer &bull; budi@publish.id</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. TAB: TEMPLATES -->
+          <div id="page-templates" class="tab-content">
+            <div class="greeting">
+              <h1>Project Templates</h1>
+              <p class="subtitle">Mulai proyek lebih cepat dengan kerangka kerja siap pakai.</p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <h3 class="card-title">Event &amp; Seminar</h3>
+                <p class="stat-sub">Checklist lengkap untuk kepanitiaan acara kampus &amp; publikasi.</p>
+              </div>
+              <div class="stat-card">
+                <h3 class="card-title">Software Sprint</h3>
+                <p class="stat-sub">Board pengembangan aplikasi dari tahap desain hingga rilis.</p>
+              </div>
+              <div class="stat-card">
+                <h3 class="card-title">Social Media Campaign</h3>
+                <p class="stat-sub">Kalender konten mingguan dan alur persetujuan desain.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. TAB: RECENT PROJECT 1 (HMIF Tech Week 2025) -->
+          <div id="page-proj-hmif" class="tab-content">
+            <div class="greeting">
+              <p class="date-text">PROJECT DETAIL</p>
+              <h1><span class="dot purple" style="display:inline-block; margin-right:8px;"></span>HMIF Tech Week 2025</h1>
+              <p class="subtitle">Koordinasi publikasi, sponsorship, dan rundown acara tahunan.</p>
+            </div>
+            <div class="task-list">
+              <div class="task-card">
+                <div class="task-left">
+                  <div class="checkbox"></div>
+                  <div>
+                    <div class="task-title">Desain Feed Instagram Countdown H-7</div>
+                    <div class="task-meta">Assigned to Rina Wulandari</div>
+                  </div>
+                </div>
+                <span class="priority-dot red"></span>
+              </div>
+              <div class="task-card completed">
+                <div class="task-left">
+                  <div class="checkbox checked"><i class="fa-solid fa-check"></i></div>
+                  <div>
+                    <div class="task-title">Konfirmasi Pembicara Utama</div>
+                    <div class="task-meta">Completed by Andi Pratama</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. TAB: RECENT PROJECT 2 (Mobile App Presensi) -->
+          <div id="page-proj-presensi" class="tab-content">
+            <div class="greeting">
+              <p class="date-text">PROJECT DETAIL</p>
+              <h1><span class="dot blue" style="display:inline-block; margin-right:8px;"></span>Mobile App Presensi</h1>
+              <p class="subtitle">Pengembangan fitur scan QR Code dan integrasi database akademik.</p>
+            </div>
+            <div class="task-list">
+              <div class="task-card">
+                <div class="task-left">
+                  <div class="checkbox"></div>
+                  <div>
+                    <div class="task-title">Integrasi Kamera QR Scanner</div>
+                    <div class="task-meta">Assigned to Budi Santoso</div>
+                  </div>
+                </div>
+                <span class="priority-dot yellow"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. TAB: RECENT PROJECT 3 (Rekrutmen Anggota Baru) -->
+          <div id="page-proj-rekrutmen" class="tab-content">
+            <div class="greeting">
+              <p class="date-text">PROJECT DETAIL</p>
+              <h1><span class="dot green" style="display:inline-block; margin-right:8px;"></span>Rekrutmen Anggota Baru</h1>
+              <p class="subtitle">Seleksi berkas, jadwal wawancara, dan pengumuman kelulusan.</p>
+            </div>
+            <div class="task-list">
+              <div class="task-card completed">
+                <div class="task-left">
+                  <div class="checkbox checked"><i class="fa-solid fa-check"></i></div>
+                  <div>
+                    <div class="task-title">Rekapitulasi Nilai Wawancara Gelombang 1</div>
+                    <div class="task-meta">Completed by Tim HR</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. TAB: CREATE NEW PROJECT -->
+          <div id="page-create" class="tab-content">
+            <div class="greeting">
+              <h1>Create New Project</h1>
+              <p class="subtitle">Buat ruang kerja proyek baru untuk tim kamu.</p>
+            </div>
+            <div class="stat-card">
+              <form id="create-project-form" class="simple-form" action="#">
+                <div class="form-group">
+                  <label for="new-proj-name">Nama Proyek</label>
+                  <input type="text" id="new-proj-name" placeholder="Contoh: Website Profil Organisasi" />
+                </div>
+                <div class="form-group">
+                  <label for="new-proj-desc">Deskripsi Singkat</label>
+                  <textarea id="new-proj-desc" rows="3" cols="30" placeholder="Tuliskan tujuan dan target proyek ini..."></textarea>
+                </div>
+                <button type="submit" class="btn-create" style="width: auto; margin-bottom: 0;">
+                  Simpan Proyek
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- 10. TAB: ABOUT US -->
+          <div id="page-about" class="tab-content">
+            <div class="greeting">
+              <h1>About Publish</h1>
+              <p class="subtitle">Platform manajemen proyek dan kolaborasi publikasi modern.</p>
+            </div>
+            <div class="stat-card">
+              <p class="mention-quote">
+                <strong>Publish</strong> dirancang untuk membantu tim organisasi, mahasiswa, dan kreator mengelola alur kerja, jadwal konten, serta pembagian tugas dalam satu antarmuka yang bersih dan terpusat.
+              </p>
+            </div>
+          </div>
+
+          <!-- 11. TAB: CONTACT US -->
+          <div id="page-contact" class="tab-content">
+            <div class="greeting">
+              <h1>Contact Us</h1>
+              <p class="subtitle">Punya pertanyaan atau masukan? Hubungi tim support kami.</p>
+            </div>
+            <div class="stat-card">
+              <form id="contact-form" class="simple-form" action="#">
+                <div class="form-group">
+                  <label for="contact-subject">Subjek Pesan</label>
+                  <input type="text" id="contact-subject" placeholder="Kendala teknis / Saran fitur" />
+                </div>
+                <div class="form-group">
+                  <label for="contact-message">Pesan</label>
+                  <textarea id="contact-message" rows="3" cols="30" placeholder="Tuliskan detail pesan kamu di sini..."></textarea>
+                </div>
+                <button type="submit" class="btn-create" style="width: auto; margin-bottom: 0;">
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- 12. TAB: FAQ -->
+          <div id="page-faq" class="tab-content">
+            <div class="greeting">
+              <h1>Frequently Asked Questions</h1>
+              <p class="subtitle">Pertanyaan yang paling sering diajukan seputar penggunaan Publish.</p>
+            </div>
+            <div class="mention-list">
+              <div class="stat-card">
+                <h3 class="card-title">Bagaimana cara menambahkan anggota ke proyek?</h3>
+                <p class="stat-sub">Buka menu Members di sidebar, lalu bagikan tautan undangan atau masukkan email anggota tim kamu.</p>
+              </div>
+              <div class="stat-card">
+                <h3 class="card-title">Apakah status tugas bisa diubah langsung?</h3>
+                <p class="stat-sub">Ya, cukup klik pada kartu tugas di Dashboard atau halaman Detail Proyek untuk menandainya selesai.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
+
+    <!-- Pemanggilan File JavaScript Eksternal -->
+    <script type="text/javascript" src="script.js"></script>
   </body>
 </html>
