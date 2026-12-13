@@ -206,7 +206,7 @@ ul {
 /* Sidebar Footer */
 .sidebar-footer {
   border-top: 1px solid var(--border-color);
-  padding-top: 16px;
+  padding-top: 5px;
   display: flex;
   align-items: center;
   justify-content: space-between;
