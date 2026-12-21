@@ -153,6 +153,14 @@
           </div>
         </div>
 
+        <!-- Tambahan di dalam .main-wrapper (sebelum .content) -->
+        <div id="org-urgent-banner" class="alert-banner urgent" style="display:none;">
+          <strong>[URGENT ORG]</strong> Batas akhir pengumpulan RAB Q4.
+        </div>
+        <div id="oversight-banner" class="banner-pantau" style="display:none;">
+          Mode Pantau Aktif (Read-Only): perubahan data dikunci untuk peran ini.
+        </div>
+
         <!-- CONTENT AREA (SEMUA SIMULASI TAB) -->
         <div class="content">
           <!-- 1. TAB: DASHBOARD -->
@@ -307,6 +315,50 @@
                   </div>
                 </div>
                 <span class="badge-count">Deadline</span>
+              </div>
+            </div>
+
+            <div class="calendar-header">
+              <div>
+                <h2 id="calendar-month-label">Kalender Program Kerja</h2>
+                <p class="calendar-subtitle">Jadwal rapat, tenggat tugas, dan milestone organisasi.</p>
+              </div>
+              <div class="calendar-controls">
+                <button type="button" id="cal-prev-month" class="btn-secondary">Bulan Lalu</button>
+                <button type="button" id="cal-today" class="btn-secondary">Hari Ini</button>
+                <button type="button" id="cal-next-month" class="btn-secondary">Bulan Depan ></button>
+              </div>
+            </div>
+
+            <div class="calendar-layout">
+              <div class="calendar-grid-wrap">
+                <div class="calendar-weekdays">
+                  <div>Min</div><div>Sen</div><div>Sel</div><div>Rab</div><div>Kam</div><div>Jum</div><div>Sab</div>
+                </div>
+                <div id="calendar-days" class="calendar-days"></div>
+              </div>
+
+              <div class="calendar-sidebar">
+                <h3 id="calendar-selected-label">Agenda Tanggal Terpilih</h3>
+                <ul id="calendar-event-list" class="calendar-event-list"></ul>
+
+                <form id="calendar-event-form" class="calendar-form" action="#" method="post">
+                  <h4>Tambah Agenda Lokal</h4>
+                  <label for="cal-event-title">Judul Agenda</label>
+                  <input type="text" id="cal-event-title" name="cal_event_title" />
+
+                  <label for="cal-event-tag">Jenis</label>
+                  <select id="cal-event-tag" name="cal_event_tag">
+                    <option value="rapat">Rapat</option>
+                    <option value="deadline">Deadline</option>
+                    <option value="event">Event</option>
+                  </select>
+
+                  <button type="submit" id="cal-add-btn" class="btn-primary">Simpan Agenda</button>
+                  <p id="cal-readonly-note" class="calendar-note is-hidden">
+                    Mode Pantau aktif: penambahan agenda dikunci.
+                  </p>
+                </form>
               </div>
             </div>
           </div>
